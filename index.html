@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f4ef">
+    <meta name="description" content="A clean, keyboard-friendly calculator for everyday math.">
+    <title>Everyday Calculator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Everyday Calculator home">
+          <span class="brand-mark" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+          </span>
+          <span>everyday<span class="brand-light">.calc</span></span>
+        </a>
+        <span class="topbar-note"><span class="status-dot"></span> Ready when you are</span>
+      </header>
+
+      <section class="calculator-layout" aria-label="Calculator">
+        <div class="intro">
+          <p class="eyebrow">A little clarity, in numbers</p>
+          <h1>Make the<br>math <span>simple.</span></h1>
+          <p class="intro-copy">A calm space for quick calculations.<br>No clutter, just the answer.</p>
+          <div class="keyboard-hint">
+            <span class="hint-icon" aria-hidden="true">⌨</span>
+            <span>Good with your keyboard, too</span>
+          </div>
+        </div>
+
+        <div class="calculator-card">
+          <div class="card-topline">
+            <span class="card-title">Calculator</span>
+            <span class="card-version">STANDARD</span>
+          </div>
+
+          <div class="display" aria-label="Calculator display">
+            <div class="expression" id="expression" aria-hidden="true"></div>
+            <output class="result" id="result" aria-live="polite" aria-atomic="true">0</output>
+          </div>
+
+          <div class="keypad" role="group" aria-label="Calculator keys">
+            <button class="key key-utility" type="button" data-action="clear" aria-label="Clear all">AC</button>
+            <button class="key key-utility" type="button" data-action="sign" aria-label="Change sign">±</button>
+            <button class="key key-utility" type="button" data-action="percent" aria-label="Percent">%</button>
+            <button class="key key-operator" type="button" data-action="operator" data-value="/" aria-label="Divide">÷</button>
+
+            <button class="key" type="button" data-action="digit" data-value="7">7</button>
+            <button class="key" type="button" data-action="digit" data-value="8">8</button>
+            <button class="key" type="button" data-action="digit" data-value="9">9</button>
+            <button class="key key-operator" type="button" data-action="operator" data-value="*" aria-label="Multiply">×</button>
+
+            <button class="key" type="button" data-action="digit" data-value="4">4</button>
+            <button class="key" type="button" data-action="digit" data-value="5">5</button>
+            <button class="key" type="button" data-action="digit" data-value="6">6</button>
+            <button class="key key-operator" type="button" data-action="operator" data-value="-" aria-label="Subtract">−</button>
+
+            <button class="key" type="button" data-action="digit" data-value="1">1</button>
+            <button class="key" type="button" data-action="digit" data-value="2">2</button>
+            <button class="key" type="button" data-action="digit" data-value="3">3</button>
+            <button class="key key-operator" type="button" data-action="operator" data-value="+" aria-label="Add">+</button>
+
+            <button class="key key-zero" type="button" data-action="digit" data-value="0">0</button>
+            <button class="key" type="button" data-action="decimal" aria-label="Decimal point">.</button>
+            <button class="key key-equals" type="button" data-action="equals" aria-label="Equals">=</button>
+          </div>
+          <p class="card-footnote"><span>↵</span> press Enter to calculate</p>
+        </div>
+      </section>
+      <footer class="footer"><span>Thoughtfully simple.</span><span>Made for the little things.</span></footer>
+    </main>
+  </body>
+</html>
